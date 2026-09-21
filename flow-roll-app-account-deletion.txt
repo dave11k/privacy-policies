@@ -1,0 +1,52 @@
+FLOWROLL - ACCOUNT & DATA DELETION
+
+Last Updated: September 2026
+
+FlowRoll - BJJ Notes & Technique Tracker (package com.flowroll.app, published by David Kiely) lets you delete your account and all associated data at any time. You can do this yourself inside the app, or request it by email.
+
+OPTION 1: DELETE YOUR ACCOUNT IN THE APP (IMMEDIATE)
+
+1. Open FlowRoll, open the menu on the Home screen, and tap Settings.
+2. In the Account section, tap Delete Account.
+3. Confirm the prompt. Your account and cloud data are deleted immediately.
+
+You must be signed in to a registered account to see this option. If you have only used FlowRoll without registering, you have an anonymous account with no email address or personal details attached; uninstalling the app removes the data on your device, and you can email us to have the anonymous cloud backup removed as well.
+
+OPTION 2: REQUEST DELETION BY EMAIL
+
+If you no longer have access to the app or your device, email us from the address linked to your account:
+
+Email: david@flowrollapp.com
+Subject: FlowRoll account deletion request
+
+Please include the email address, or the Apple / Google account, you used to sign in. We verify the request against the account owner and complete deletion within 30 days. You will receive a confirmation reply once it is done.
+
+WHAT IS DELETED
+
+When your account is deleted, we permanently remove:
+
+- Your login credentials and authentication record
+- Your profile (name, username, avatar, bio, belt rank, gym affiliation)
+- Your technique library, training sessions, notes, and systems stored in the cloud
+- Photos and videos you uploaded to sessions or techniques, and your avatar
+- Your posts, comments, reactions, follows, followers, blocks, and gym memberships
+- AI Coach conversations and training analyses
+- Support chat messages and reports you submitted
+- Achievements, challenges, streaks, and progress data
+- Push notification tokens
+
+WHAT IS KEPT, AND FOR HOW LONG
+
+- Nothing personal is kept by us after deletion completes. Deletion is permanent and cannot be undone.
+- Purchase records are held by Apple or Google and by our billing provider (RevenueCat) as required for refunds and accounting. Deleting your FlowRoll account does not cancel a subscription - cancel it in your App Store or Google Play subscription settings.
+- Feedback you sent through the feedback form is kept so we can act on it, but it is no longer linked to your account.
+- Analytics, crash, and advertising-measurement data already sent to our providers (PostHog, Sentry, Meta) is retained according to their own retention policies. Contact us if you want us to request its removal.
+- Data on your device is not affected by an email deletion request. Use Settings > Clear All Data, or uninstall the app, to remove it.
+
+DELETING SOME DATA WITHOUT DELETING YOUR ACCOUNT
+
+You can delete individual techniques, sessions, posts, and comments at any time in the app, and export your data to a JSON file from Settings before deleting anything.
+
+QUESTIONS
+
+Contact david@flowrollapp.com. Our full privacy policy is available at https://github.com/dave11k/privacy-policies/blob/main/flow-roll-app-privacy-policy.txt
