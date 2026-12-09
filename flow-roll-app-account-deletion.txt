@@ -1,6 +1,6 @@
 FLOWROLL - ACCOUNT & DATA DELETION
 
-Last Updated: September 2026
+Last Updated: December 2026
 
 FlowRoll - BJJ Notes & Technique Tracker (package com.flowroll.app, published by David Kiely) lets you delete your account and all associated data at any time. You can do this yourself inside the app, or request it by email.
 
@@ -28,8 +28,8 @@ When your account is deleted, we permanently remove:
 - Your login credentials and authentication record
 - Your profile (name, username, avatar, bio, belt rank, gym affiliation)
 - Your technique library, training sessions, notes, and systems stored in the cloud
-- Photos and videos you uploaded to sessions or techniques, and your avatar
-- Your posts, comments, reactions, follows, followers, blocks, and gym memberships
+- Photos and videos you uploaded to sessions, techniques, or gym posts, and your avatar
+- Your feed posts, comments, reactions, follows, followers, blocks, gym memberships, gym posts, and gym comments
 - AI Coach conversations and training analyses
 - Support chat messages and reports you submitted
 - Achievements, challenges, streaks, and progress data
@@ -37,7 +37,11 @@ When your account is deleted, we permanently remove:
 
 WHAT IS KEPT, AND FOR HOW LONG
 
-- Nothing personal is kept by us after deletion completes. Deletion is permanent and cannot be undone.
+- Deletion is permanent and cannot be undone. Your account, profile, and the content listed above are removed from our systems. The items below are the exceptions.
+- Copies held by other users: techniques you sent to another user or posted in a gym that they saved to their own library, notifications they already received about your activity (which include your name), and your name where another user tagged or typed it in their own training session. Email us if you want a specific item removed.
+- Gym pages you created stay available for their members (name, logo, schedule) and are no longer linked to you; another member can claim the page. Email us if you want the gym page removed.
+- Reports that other users made about your content are kept, without your account identifier but including a short excerpt of the reported text, for as long as we need them for safety, complaints, and legal claims.
+- Backups may hold your data for a limited period until they are overwritten.
 - Purchase records are held by Apple or Google and by our billing provider (RevenueCat) as required for refunds and accounting. Deleting your FlowRoll account does not cancel a subscription - cancel it in your App Store or Google Play subscription settings.
 - Feedback you sent through the feedback form is kept so we can act on it, but it is no longer linked to your account.
 - Analytics, crash, and advertising-measurement data already sent to our providers (PostHog, Sentry, Meta) is retained according to their own retention policies. Contact us if you want us to request its removal.
@@ -45,7 +49,7 @@ WHAT IS KEPT, AND FOR HOW LONG
 
 DELETING SOME DATA WITHOUT DELETING YOUR ACCOUNT
 
-You can delete individual techniques, sessions, posts, and comments at any time in the app, and export your data to a JSON file from Settings before deleting anything.
+You can delete individual techniques and sessions, remove your posts from the feed, and delete your comments, gym posts, and gym comments at any time in the app (email us to remove anything you cannot delete yourself), and export your data to a JSON file from Settings before deleting anything.
 
 QUESTIONS
 
