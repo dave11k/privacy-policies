@@ -1,0 +1,174 @@
+FLOWROLL TERMS OF SERVICE
+
+Effective Date: December 2026
+
+These Terms of Service ("Terms") are an agreement between you and David Kiely, trading as FlowRoll, based in Ireland ("FlowRoll", "we", "our", or "us"). They cover your use of the FlowRoll mobile application and its online features (together, the "App"). By creating an account, or by downloading, installing, or using the App, you agree to these Terms. If you do not agree, do not use the App.
+
+Section 7 (Community Rules) applies to everything you post. We do not tolerate objectionable content or abusive behaviour, and we remove content and accounts that break those rules.
+
+1. WHO CAN USE FLOWROLL
+You must be at least 16 years old to use the App. If you are under 18, you confirm that a parent or guardian has read and agreed to these Terms on your behalf and is responsible for your use of the App. You must not use the App if we have previously removed your account for breaking these Terms. If we learn that someone under 16 is using the App, we will close the account and delete its data.
+
+2. THE SERVICE
+FlowRoll is an app for Brazilian Jiu-Jitsu practitioners to track techniques, training sessions, and progress. It includes offline tracking, cloud backup and sync, analytics, achievements and challenges, a social feed, public profiles, leaderboards, gym communities, technique sharing, AI-powered features, and a paid subscription ("FlowRoll Pro"). Your data is stored on your device and, when you have an account, on our servers as described in our Privacy Policy.
+
+3. ACCOUNTS
+You can use the App with an anonymous account or a registered account (email and password, Sign in with Apple, or Sign in with Google). You agree to give accurate information, to keep your login details confidential, and that you are responsible for everything done through your account. You must not impersonate another person, gym, or organisation, or choose a username or display name that is offensive or misleading. You can delete your account at any time in Settings.
+
+4. SUBSCRIPTIONS AND PAYMENTS
+Some features require a FlowRoll Pro subscription.
+
+- Payment is charged to your Apple App Store or Google Play account when you confirm the purchase. We never receive your payment card details.
+- Subscriptions renew automatically unless cancelled at least 24 hours before the end of the current period. You can manage or cancel your subscription in your App Store or Google Play account settings at any time; cancellation takes effect at the end of the current billing period. Deleting your FlowRoll account does not cancel a subscription.
+- If a free trial is offered, it converts to a paid subscription unless cancelled before the trial ends. Unused trial time is forfeited when you purchase a subscription.
+- Prices may change; we will give notice as required by the applicable store. Refunds are handled by Apple or Google under their policies and the law that applies to you.
+- Promotional codes are offered at our discretion, are not redeemable for cash, and may be revoked if abused.
+- If we suspend or close your account because you broke these Terms, you are not entitled to a refund from us for the remaining subscription period, except where the law requires one.
+
+5. CONTENT IN THE APP
+"Your Content" means anything you create, upload, or post in the App, including techniques, notes, tags, links, systems, sessions, photos, videos, captions, comments, reactions, profile details (such as your name, username, bio, avatar, gym, location, and Instagram handle), gym pages, gym posts, schedules and logos, challenge titles, promotion announcements, and messages you send us.
+
+Some of Your Content is private to you (for example, your technique library and session notes). Some is visible to other people when you choose to share it or because of how a feature works: posts on the feed, your public profile and stats, leaderboard entries, gym pages and gym posts, comments and reactions, and techniques you send to other users. Your privacy settings and the share options you pick control much of this; the Privacy Policy explains who can see what.
+
+6. YOUR CONTENT: OWNERSHIP, LICENCE, AND YOUR PROMISES
+
+6.1 You own it. You keep ownership of Your Content. We do not claim it.
+
+6.2 Licence to us. So that we can run the App, you give us a worldwide, non-exclusive, royalty-free licence to host, store, copy, back up, format, resize, transcode, translate, display, and distribute Your Content within the App and its supporting services. This covers showing it to the audience you chose (including in feeds, trending or featured slots, gym pages, leaderboards, notifications, and search), creating thumbnails and share images, and reviewing it for safety and compliance with these Terms. We can pass this licence to the service providers who host and process data for us, only for those purposes. We will not use Your Content in our advertising or marketing outside the App without asking you first.
+
+6.3 Licence to other users. When you share content with other users, you allow them to view it in the App and, where a feature is built for it, to save or reuse it for their own personal training (for example, saving a technique you shared with them or posted in a gym to their own library).
+
+6.4 How long the licence lasts. The licence ends when you delete the content or your account, except that: (a) copies may remain in backups for a limited period; (b) content you sent to or shared with other users may remain with them (for example, a technique they saved, or a notification they received); (c) other users may have already seen, saved, or shared it outside the App; and (d) we may keep a record of content that was reported or removed where we need it for safety, to deal with complaints or legal claims, or to comply with the law.
+
+6.5 Your promises. Each time you post or share, you confirm that:
+- you created the content or have all the rights and permissions needed to share it and to give the licences above;
+- it does not infringe anyone's copyright, trademark, privacy, image, or other rights. In particular, do not upload paid instructionals, course material, or other people's videos or photos unless you have the right to;
+- everyone who can be identified in it (for example, training partners in a photo or video, or people you tag or name) has agreed to appear, and for anyone under 18 that a parent or guardian has agreed;
+- if you create or manage a gym page, you are authorised to represent that gym and to use its name, logo, and schedule; and
+- it complies with these Terms and the law.
+
+6.6 You are responsible for Your Content. You, not FlowRoll, are responsible for what you post and for the consequences of posting it. Do not post anything you would not want others to see or keep: once shared, we cannot recall copies others have made.
+
+6.7 If you appear in someone else's content. If another user has posted a photo or video of you, tagged or named you, or shared information about you without your agreement, you can report it in the App or email david@flowrollapp.com and we will review it and remove it where appropriate. You do not need a FlowRoll account to ask.
+
+7. COMMUNITY RULES
+FlowRoll is for training partners and friends. There is no tolerance for objectionable content or abusive users. You must not post, upload, share, or link to anything that:
+
+- is illegal, or encourages or instructs illegal activity;
+- sexualises, exploits, or endangers children in any way. We remove this immediately, close the account, and report it to the relevant authorities;
+- is sexually explicit or pornographic;
+- harasses, bullies, threatens, stalks, or intimidates anyone, or encourages others to do so;
+- is hateful or discriminatory towards people on the basis of race, ethnicity, nationality, religion, sex, gender identity, sexual orientation, disability, age, or serious illness;
+- shows or promotes real violence, serious injury inflicted outside consensual training, self-harm, or dangerous behaviour, or glorifies deliberately injuring a training partner;
+- shares someone's private information, or photos or videos of them, without their consent;
+- impersonates another person, gym, coach, or organisation, or falsely claims a rank, title, or affiliation in order to mislead;
+- is defamatory, or is deliberately false or misleading in a way that could cause harm;
+- infringes someone's intellectual property or other rights;
+- is spam, advertising, or promotion you were not given permission to post, a scam, or malware, or links to any of these; or
+- is otherwise objectionable in a community that includes people aged 16 and over.
+
+You must also not use the App to contact someone who has blocked you or asked you to stop, create accounts to get around a block, suspension, or ban, or abuse the reporting tools by making reports you know to be false.
+
+8. GYMS AND GYM COMMUNITIES
+Gym pages are created and run by users, not by FlowRoll. Unless we say otherwise, a gym page in the App is not verified by us, and we do not endorse, employ, or represent any gym, coach, or member.
+
+- If you create, claim, or manage a gym page, you are responsible for the page's content (name, description, logo, photos, schedule, posts, and challenges) and for how you use your admin powers. You must have the gym's authority to do so.
+- Gym owners and coaches can remove posts and comments in their gym, and gym owners can remove members. They must use these powers fairly and must remove content that breaks these Terms when they become aware of it.
+- When you join a gym, other members can see your membership, your name and avatar, your activity and stats within the gym (such as leaderboard positions, milestones, and challenge contributions), and what you post there.
+- We may transfer, rename, restrict, or remove a gym page where there is a dispute about who is entitled to run it, where it is abandoned, or where it breaks these Terms. If a gym's creator deletes their account, the gym page may remain and become available for another member to claim.
+
+9. MODERATION, REPORTING, AND ENFORCEMENT
+
+9.1 How we moderate. We use an automated word filter that masks profanity in public text and refuses offensive names. We do not pre-screen posts, photos, or videos before they appear, and we do not actively monitor everything posted. Reports are reviewed by a person. We do not use automated systems to decide to suspend or ban accounts. Some places in the App rank or highlight content (for example, trending posts, suggestions, and leaderboards) based on signals such as recency, reactions, who you follow, your gym, and training statistics.
+
+9.2 Your tools. You can block another user, which stops each of you seeing or interacting with the other's posts, comments, and profile. You can report posts, comments, gym pages, gym posts, challenges, techniques another user sent you, and user profiles from within the App. You can remove your own posts from the feed, delete your own comments, gym posts, and gym comments, delete comments other people leave on your posts, and remove a tag of yourself from someone else's post. For anything you cannot report or remove in the App, email david@flowrollapp.com and tell us what it is and where you saw it.
+
+9.3 What we do with reports. We aim to review reports within 24 hours. We do not tell the person you reported who made the report. Where content breaks these Terms or the law, we will remove it and take action against the account responsible.
+
+9.4 What we may do. We may, at our discretion and without prior notice, remove or restrict any content, limit features, remove a gym page, and suspend or permanently close any account, where we reasonably believe that these Terms or the law have been broken, that someone is at risk of harm, or that it is needed to protect the App or its users. How we respond depends on how serious the problem is and whether it has happened before. We close the accounts of people who repeatedly break these Terms, including repeat infringers of intellectual property rights.
+
+9.5 Telling you, and appeals. When we remove your content or restrict or close your account, we will tell you and give our reasons where we have a way to reach you, unless the law prevents it or doing so would put someone at risk. If you think we got it wrong - whether we acted against you or decided not to act on your report - email david@flowrollapp.com within six months and we will look at it again. A person will review your appeal.
+
+9.6 Authorities. We may preserve and disclose content and account information to law enforcement or other authorities where the law requires it or where we believe in good faith it is necessary to prevent serious harm to any person.
+
+9.7 No obligation to monitor. We have the right, but not the obligation, to review or remove content. We cannot promise that the App will be free of content that breaks these Terms, and to the extent the law allows we are not liable for content posted by users.
+
+10. COPYRIGHT AND OTHER RIGHTS COMPLAINTS
+If you believe content in the App infringes your copyright, trademark, or other rights, or is otherwise illegal, email david@flowrollapp.com with the subject "Content complaint" and include:
+
+- your name and contact details, and who you act for if not yourself;
+- what the content is and where it appears in the App (for example, the username of the person who posted it, the gym, and the date);
+- for rights complaints, the work or right you say is infringed, and why the use is not permitted;
+- a statement that you believe in good faith that the information in your notice is accurate, and, for rights complaints, that you are the rights holder or authorised to act for them.
+
+We will review the notice, remove or disable the content where appropriate, and tell you the outcome. We may pass your notice to the person who posted the content. If your content was removed and you believe that was a mistake, you can reply with your reasons and we will reconsider. Knowingly sending a false notice may make you liable for damages.
+
+11. OTHER USERS AND THEIR CONTENT
+Content posted by other users belongs to them and reflects their views, not ours. We do not check it for accuracy, safety, or legality, and we do not endorse it. Techniques, tips, and training advice shared by other users or gyms are used at your own risk (see Section 14). You are responsible for your own dealings with other users, both in the App and in person. We are not a party to disputes between users or between a user and a gym, although we may step in under Section 9. You may not copy, scrape, or republish other users' content outside the App without their permission, other than through the App's own share features.
+
+12. AI FEATURES
+The AI Coach, training analyses, voice logging, and Roll Analysis use third-party artificial intelligence services (currently OpenAI and Google) to generate responses, transcriptions, and analyses. AI output can be inaccurate, incomplete, or unsuitable for your situation. It is general information only and is not professional advice of any kind, including medical, health, or safety advice. Always rely on a qualified instructor for how to train safely.
+
+If you upload a video for Roll Analysis, you confirm that you have the agreement of everyone who appears in it. AI features have usage limits that may change. You must not abuse these features, try to get around usage limits, or use them to produce content that breaks these Terms.
+
+13. ACCEPTABLE USE OF THE APP
+You agree to use the App only for lawful purposes, and not to:
+- reverse engineer, decompile, or tamper with the App or its backend services, except where the law gives you a right to that cannot be excluded;
+- interfere with, overload, damage, or impair the App or other users' use of it;
+- get around feature gates, subscription checks, usage quotas, rate limits, moderation filters, or security measures;
+- scrape, harvest, or collect other users' data or content, or use automated tools to access the App;
+- access another user's account or data without permission; or
+- use the App to send unsolicited messages or to promote anything commercially without our written permission.
+
+14. ASSUMPTION OF RISK
+Brazilian Jiu-Jitsu and other martial arts are physically demanding and carry a real risk of injury. The App is a tracking and educational tool only. Nothing in it - including the technique library, 3D animations, AI output, and content from other users or gyms - is a substitute for qualified in-person instruction. You train at your own risk. Always train under qualified supervision and within your physical limits, and consult a doctor before starting or changing a training programme.
+
+15. OUR INTELLECTUAL PROPERTY AND YOUR FEEDBACK
+The App, including its software, design, text, graphics, logos, and built-in technique content, is owned by us or our licensors and is protected by intellectual property laws. We give you a personal, non-exclusive, non-transferable, revocable licence to use the App for your own non-commercial use in line with these Terms. This does not include Your Content, which remains yours under Section 6.
+
+If you send us suggestions or feedback about the App, you allow us to use them without restriction or payment.
+
+16. THIRD-PARTY SERVICES AND LINKS
+The App relies on third-party services and may show links and embedded content from third parties (for example, YouTube, TikTok, or Instagram links added by users or suggested by the AI Coach). We do not control those services or sites and are not responsible for their content or practices. Opening a link takes you outside the App, and the other site's terms apply.
+
+17. PRIVACY
+Our Privacy Policy explains what data we collect, how we use it, and the third-party services involved. Please read it.
+
+18. DATA AND BACKUPS
+When you have an account, your data is backed up to our servers. We take reasonable measures to protect it, but we recommend exporting your data from time to time using the in-app export feature. To the extent the law allows, we are not liable for loss of data caused by device failure, account deletion, service interruption, or other circumstances outside our reasonable control.
+
+19. DISCLAIMERS
+THE APP IS PROVIDED "AS IS" AND "AS AVAILABLE". TO THE EXTENT THE LAW ALLOWS, WE GIVE NO WARRANTIES OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING THAT THE APP WILL BE UNINTERRUPTED, ERROR-FREE, SECURE, OR FREE OF HARMFUL COMPONENTS, OR THAT ANY CONTENT IN IT (INCLUDING USER CONTENT AND AI OUTPUT) IS ACCURATE, SAFE, OR LAWFUL.
+
+20. LIMITATION OF LIABILITY
+TO THE MAXIMUM EXTENT THE LAW ALLOWS:
+- WE ARE NOT LIABLE FOR ANY INDIRECT, INCIDENTAL, SPECIAL, CONSEQUENTIAL, OR PUNITIVE LOSS, OR FOR LOSS OF PROFITS, REVENUE, DATA, GOODWILL, OR OPPORTUNITY;
+- WE ARE NOT LIABLE FOR CONTENT POSTED BY USERS, FOR THE CONDUCT OF ANY USER OR GYM (ONLINE OR IN PERSON), OR FOR INJURY SUFFERED IN TRAINING; AND
+- OUR TOTAL LIABILITY TO YOU FOR ALL CLAIMS RELATING TO THE APP IS LIMITED TO THE GREATER OF (A) THE AMOUNT YOU PAID FOR FLOWROLL PRO IN THE 12 MONTHS BEFORE THE CLAIM AROSE AND (B) EUR 50.
+
+Nothing in these Terms excludes or limits liability that cannot be excluded or limited by law, including liability for death or personal injury caused by our negligence, for fraud, or under consumer protection laws that apply to you. If you are a consumer, you keep all the rights the law of your country of residence gives you.
+
+21. YOUR RESPONSIBILITY TO US
+To the extent the law allows, you agree to compensate us for any claims, losses, damages, and reasonable costs (including legal fees) that we incur because of Your Content, your use of the App in breach of these Terms, or your infringement of someone else's rights.
+
+22. CHANGES
+We may change, suspend, or discontinue features of the App. We may also update these Terms, for example when we add features or when the law changes. If a change is material, we will tell you in the App or by email before it takes effect, and the "Effective Date" above will be updated. If you do not agree with the updated Terms, stop using the App and delete your account; continuing to use the App after the change takes effect means you accept it.
+
+23. SUSPENSION AND TERMINATION
+You can stop using the App and delete your account in Settings at any time. We may suspend or close your account or your access to online features as described in Section 9, if you break these Terms, or where the law requires it. Sections that by their nature should continue after termination will continue, including Sections 6, 9.6, 10, 11, 14, 15, 19, 20, 21, and 24.
+
+24. GOVERNING LAW AND DISPUTES
+These Terms are governed by the laws of Ireland, and the courts of Ireland have jurisdiction. If you are a consumer living in another country, you also keep the protection of the mandatory laws of that country and may bring proceedings in its courts. Please contact us first at david@flowrollapp.com - most problems can be sorted out quickly that way.
+
+25. APP STORE TERMS
+If you downloaded the App from the Apple App Store: these Terms are between you and us, not Apple. Apple is not responsible for the App or its content, has no obligation to provide maintenance or support for it, and is not responsible for any claims relating to the App (including product liability, legal compliance, consumer protection, or intellectual property claims). If the App fails to meet an applicable warranty, you may notify Apple for a refund of the purchase price, if any; Apple has no other warranty obligation. You confirm that you are not in a country subject to a US Government embargo and are not on any US Government list of prohibited or restricted parties. Apple and its subsidiaries are third-party beneficiaries of these Terms and may enforce them against you. Your use of the App must also comply with the App Store's usage rules.
+
+If you downloaded the App from Google Play, Google Play's terms also apply to your download and purchases, and Google is not responsible for the App or its content.
+
+26. GENERAL
+These Terms and the Privacy Policy are the whole agreement between you and us about the App. If part of these Terms is found to be unenforceable, the rest still applies. If we do not enforce a term, that is not a waiver of it. You may not transfer your rights under these Terms; we may transfer ours to a successor to the App, and your rights will not be reduced. These Terms do not give rights to anyone else, except as stated in Section 25.
+
+27. CONTACT
+Questions, reports, complaints, and legal notices:
+Email: david@flowrollapp.com
+This address is also our point of contact for users and authorities. You can write to us in English.
