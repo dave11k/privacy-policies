@@ -1,8 +1,10 @@
 FLOWROLL PRIVACY POLICY
 
-Last Updated: September 2026
+Last Updated: December 2026
 
-FlowRoll - BJJ Notes & Technique Tracker ("FlowRoll", "we", "our", or "us") is committed to protecting your privacy. This Privacy Policy explains what information we collect, how we use it, who we share it with, and the choices you have when you use our mobile application (the "App").
+FlowRoll - BJJ Notes & Technique Tracker (the "App") is published by David Kiely, trading as FlowRoll, based in Ireland ("FlowRoll", "we", "our", or "us"). We are the data controller for the personal data described here. This Privacy Policy explains what information we collect, how we use it, who we share it with, who can see what you post, and the choices you have.
+
+FlowRoll is for people aged 16 and over.
 
 1. INFORMATION WE COLLECT
 
@@ -10,93 +12,144 @@ Information you provide:
 
 • Account information: If you create an account, your email address and a password, or the identifier and email address supplied by Apple or Google if you use Sign in with Apple or Sign in with Google. You can also use the App without registering: you are given an anonymous account identified by a randomly generated identifier rather than your personal details (on some older installs, a device-derived hash was used instead). You can upgrade an anonymous account to a full account at any time and keep your data.
 • Profile information: Name, username, display name, profile photo or avatar, bio, belt rank and stripes, years of training, gym affiliation, location (free text that you type - we never read your device's GPS), and Instagram username - all optional except a display name.
-• Training data: Techniques (names, categories, notes, tags, reference links, and any photos or videos you attach), training sessions (date, location, class type, duration, satisfaction rating, techniques practiced, submissions, taps, and any training partners you tag or name), and any photos you attach to sessions.
-• Social content: Posts you share to the feed, captions, comments, reactions, the users you follow, the users you block, and gyms you join or manage.
+• Training data: Techniques (names, categories, notes, tags, reference links, custom animations, and any photos or videos you attach), systems, training sessions (date, location, class type, duration, satisfaction rating, techniques practiced, submissions, taps, and any training partners you tag or name), and any photos you attach to sessions.
+• Social and community content: Posts you share to the feed, captions, photos, comments, reactions, the users you follow, the users you block, techniques you send to other users, the gyms you join, create, or manage, and what you post in a gym (posts, comments, photos, promotion announcements, challenges, and - for gym admins - the gym's name, description, logo, and schedule).
+• Information about other people: Your content can include other people - training partners in a photo or video, or people you tag or name in a session. Please only include people who are happy to appear. Anyone can ask us to remove content about them (see Section 4).
 • AI Coach conversations: Messages you send to the AI Coach, the responses you receive, and the training analyses generated for you.
+• Roll Analysis videos: If you use Roll Analysis, the video clip you choose to upload, what you tell us about it (which person you are, gi or no-gi, what you were working on), and the written analysis generated for you. The clip is deleted from our servers as soon as the analysis finishes - we keep only the written analysis. Other people in the clip, such as your training partner, will be visible in it, so only upload footage they are comfortable with.
 • Voice recordings: If you use voice logging, a short audio recording of you describing your session. The recording is used only to transcribe and create your session draft - we do not keep the audio.
-• Support and feedback: Messages you send us through in-app support chat or the feedback form, and any reports you submit about other users' content.
+• Support and feedback: Messages you send us through in-app support chat or the feedback form. When you send a support message, the App attaches diagnostic details so we can help: your account email and sign-in method, app version and build, device make and model, operating system version, language and time zone, and your subscription and trial status.
+• Reports: When you report a post, comment, or user, we record who made the report, what was reported, the reason and details you give, and a short excerpt of the reported text.
 
 Information collected automatically:
 
 • Usage analytics: Events such as app opens, screens viewed, features used, in-app searches, and subscription/paywall interactions, along with device and app version information (via PostHog).
+• Screen recordings of early app use: During your first days with the App, we may record how the App's screens look and where you tap and scroll, so we can find and fix confusing steps. Text entry fields and images are masked on your device before anything is sent, so what you type and your photos are not part of the recording. Other text shown on screen (such as names and labels) can appear in it. No audio, camera or microphone is recorded (via PostHog).
 • Crash and performance data: Error reports and performance traces when something goes wrong (via Sentry).
 • Purchase information: Subscription status and purchase events (via RevenueCat and the Apple App Store / Google Play). We never see or store your payment card details - payment is handled entirely by Apple or Google.
 • Push notification token: If you enable notifications, a device push token so we can deliver them.
-• Advertising and device identifiers: Your device's advertising identifier (Apple's IDFA - only if you allow tracking when iOS asks - or the Android advertising ID), the identifier-for-vendor on iOS, an anonymous install ID generated by Meta's SDK, and your IP address. These are used for advertising measurement as described in Section 5.
+• Advertising and device identifiers: Your device's advertising identifier (Apple's IDFA - only if you allow tracking when iOS asks - or the Android advertising ID), the identifier-for-vendor on iOS, anonymous install IDs generated by the Meta and Tenjin SDKs, and your IP address. These are used for advertising measurement as described in Section 5.
+
+Device permissions: The App asks for camera and photo library access (to attach photos and videos), microphone access (voice logging and recording videos), notifications (optional reminders and social activity), and, on iOS, tracking permission (see Section 5). Each is used only for that feature and can be turned off in your device settings.
 
 2. HOW WE STORE YOUR DATA
 
-Your data is stored locally on your device in a SQLite database, so the core of the App works offline. When you have an account (including an anonymous one), your profile and training data are also backed up and synced to our cloud database, hosted on Supabase, so you can restore your data and use the App across devices. Photos, videos, and avatars you upload are stored in cloud storage buckets tied to your account. Cloud data is protected by row-level security so that only you (and, for content you choose to share, other users) can access it. Signing out removes your account's data from the device; the cloud copy is kept and syncs back when you sign in again.
+Your data is stored locally on your device in a SQLite database, so the core of the App works offline. When you have an account (including an anonymous one), your profile and training data are also backed up and synced to our cloud database, hosted on Supabase, so you can restore your data and use the App across devices. Database records are protected by row-level security so that only you (and, for content you choose to share, the audience you chose) can read them. Signing out removes your account's data from the device; the cloud copy is kept and syncs back when you sign in again.
+
+Photos, videos, avatars, and gym images you upload are stored in cloud storage. Most of these files are served from long, hard-to-guess web addresses that do not themselves require a login, so that they load quickly in the App. We do not publish or list those addresses, but anyone who obtains the exact address of a file (for example, someone you shared the content with) can open it. Do not upload images or videos you need to keep strictly confidential.
 
 3. HOW WE USE YOUR INFORMATION
 
 • To provide the App's core features: recording and displaying your training history, techniques, analytics, achievements, challenges, and progress.
 • To back up your data and sync it across devices.
-• To provide social features: showing your public profile, shared sessions, comments, reactions, and gym memberships to other users according to your privacy settings.
-• To provide AI features: your AI Coach messages and a digest of your training data (which can cover your whole training history, including technique names and session notes) are sent to OpenAI to generate coaching responses and training analyses; voice recordings are sent to OpenAI for transcription. When the AI Coach recommends videos, your topic is used to search the YouTube API.
-• To keep the community safe: filtering profanity in public content, honouring the blocks you set, and reviewing content that users report.
-• To manage subscriptions, free trials, and feature access.
+• To provide social and community features: showing your profile, posts, comments, reactions, leaderboard entries, and gym activity to other users as described in Section 4, and sending notifications about that activity.
+• To provide AI features: your AI Coach messages and a digest of your training data (which can cover your whole training history, including your name, belt rank, technique names, and session notes) are sent to OpenAI to generate coaching responses and training analyses, and the AI Coach may run a web search on your topic; voice recordings are sent to OpenAI for transcription. When the AI Coach or Roll Analysis recommends videos, the topic is used to search the YouTube API. When you use Roll Analysis, your video clip and what you told us about it are sent to Google (Gemini API) to generate the analysis; Google deletes the uploaded clip within 48 hours, and we delete our copy as soon as the analysis finishes.
+• To keep the community safe and enforce our Terms: filtering profanity in public content, honouring the blocks you set, reviewing reported content, removing content, and suspending or closing accounts.
+• To manage subscriptions, free trials, and feature access, and to email you about your subscription (for example, a welcome message, a cancellation confirmation, or a billing problem).
 • To send notifications you have enabled (e.g., training reminders, trial reminders, social activity, replies to your support messages).
 • To understand how the App is used, fix crashes, and improve the App.
 • To measure the performance of our own advertising (see Section 5).
 • To respond to your support and feedback messages.
+• To comply with the law, respond to lawful requests, and establish or defend legal claims.
 
-We do not sell your personal information, and we do not show third-party ads in the App.
+We do not sell your personal information, and we do not show third-party ads in the App. We do not use your content in our own advertising or marketing outside the App without asking you first.
 
-4. SOCIAL FEATURES AND PUBLIC CONTENT
+Legal bases (for users in the EU, EEA, and UK): we process your data to perform our contract with you (providing the App, your account, sync, social features you use, AI features you request, subscriptions, and support); on the basis of our legitimate interests (keeping the App and community safe, moderation and enforcement, preventing abuse, analytics and product improvement, crash reporting, and measuring our advertising); with your consent where we ask for it (the iOS tracking prompt, notifications, camera, microphone, and photo access - you can withdraw it at any time in your device settings); and to comply with legal obligations.
 
-When you share a session to the feed, the shared content (including any caption and photo, your display name, belt rank, and avatar) is visible to other users according to the share scope you choose. Your public profile and stats are visible to other users according to your privacy settings, which let you control profile visibility, whether your techniques, sessions, and stats are shown, and whether others can follow you. If you join a gym in the App, your membership may be visible to other members of that gym, and gym admins can manage membership of their gym. You can block other users and report content; reports are reviewed by us. Content you have shared publicly may have been seen or cached by others before you delete it.
+4. SOCIAL FEATURES, GYMS, AND WHO CAN SEE YOUR CONTENT
+
+Much of the App is private to you: your technique library, session notes, systems, AI Coach conversations, and support messages are not shown to other users unless you choose to share them. The following are visible to other people:
+
+• Feed posts: When you share a session, the post - your caption and photo, the session date, type, length, satisfaction rating, location text, submissions, the people you tagged or named, and your display name, belt rank, and avatar - is visible to everyone in the App or only to your followers, depending on the share option you choose. Your private session notes are not included. Public posts can appear in Discover, in trending or featured slots, and on the page and photo strip of a gym you belong to. A public gym's page and photo strip can be viewed by people who are not signed in.
+• Comments and reactions: Visible to everyone who can see the post, along with your name and avatar.
+• Your profile: Your username, display name, avatar, bio, gym, location, belt rank, streaks and stats, and Instagram username are visible to signed-in users according to your privacy settings, which let you control profile visibility, whether your techniques, sessions, and stats are shown, and whether others can follow you. Your name and avatar also appear in follower lists and suggestions.
+• Leaderboards: If your profile is public and you have a username, your username, avatar, and training totals (such as hours, streaks, and submissions) can appear on leaderboards. Making your profile private removes you from the global leaderboards.
+• Gyms: If you join a gym, other members can see your membership, name, avatar, belt rank, what you post there, and your activity within the gym - leaderboard positions, milestone and promotion posts, weekly recaps, and challenge contributions. Some of these totals are calculated from all the sessions you log, including sessions you have not shared. Gym owners and coaches can remove posts and comments in their gym, and gym owners can remove members. A public gym's name, location, description, logo, schedule, and overall challenge progress can be seen by anyone.
+• Techniques you send or post: When you send a technique to another user or attach a technique or system to a gym post, the recipients receive its name, notes, tags, links, and attached photos or videos, and can save a copy to their own library. Copies they have saved stay with them even if you later delete the original or your account.
+• Tagging: If you tag another user or type a training partner's name in a session you share, that name is shown on the post. A user who has been tagged can remove the tag themselves from the post's menu.
+• Share cards: Images you create and share to Instagram or elsewhere leave the App and are then governed by the service you shared them to.
+
+Blocking: You can block another user. Neither of you will then see the other's posts, comments, or profile, and the other person is not told. You are also hidden from each other on the global leaderboards. Blocking does not remove either of you from the member list or leaderboard of a gym you both belong to.
+
+Reporting and moderation: You can report posts, comments, gym pages, gym posts, challenges, techniques sent to you, and profiles in the App, or email us about anything else. Reports are reviewed by a person; we do not tell the person you reported who made the report. An automated word filter masks profanity in public text and refuses offensive names. We do not use automated systems to decide to suspend or close accounts. If we remove your content or restrict your account, you can ask us to review the decision by emailing us.
+
+If you appear in someone else's content: If another user has tagged you, you can remove the tag yourself. If they have posted a photo or video of you, or named you, and you want it removed, report it in the App or email david@flowrollapp.com. You do not need a FlowRoll account to ask.
+
+Content you have shared may have been seen, saved, screenshotted, or shared onward by others before you delete it, and we cannot recall those copies.
 
 5. ADVERTISING MEASUREMENT
 
-We advertise FlowRoll on Meta's platforms (Facebook and Instagram). To understand whether those ads work, we measure which installs and subscriptions came from them:
+We advertise FlowRoll on Meta's platforms (Facebook and Instagram) and on other platforms such as TikTok. To understand whether those ads work, we measure which installs and subscriptions came from them:
 
-• The App includes Meta's SDK, which reports app installs and app opens to Meta along with basic device information, an anonymous install ID, and your device's advertising identifier where available. On iOS the advertising identifier (IDFA) is only used if you choose "Allow" when iOS asks whether FlowRoll may track you.
-• When you start a free trial or subscribe, our subscription provider (RevenueCat) sends that purchase event to Meta on our behalf, together with identifiers that let Meta match it to an ad: the anonymous install ID, your IP address, your advertising identifier where available, and - if your account has an email address - a hashed (scrambled) version of that email.
+• The App includes Meta's SDK, which reports app installs, app opens, and - when you start a free trial or subscribe - that event and its price, to Meta along with basic device information, an anonymous install ID, and your device's advertising identifier where available. On iOS the advertising identifier (IDFA) is only used if you choose "Allow" when iOS asks whether FlowRoll may track you.
+• When you start a free trial or subscribe, our subscription provider (RevenueCat) also sends that purchase event to Meta on our behalf, together with identifiers that let Meta match it to an ad: the anonymous install ID, your IP address, your advertising identifier where available, and - if your account has an email address - a hashed (scrambled) version of that email. On iOS, the advertising identifier and the hashed email are only provided for this purpose if you chose "Allow" on the tracking prompt; if you did not, Meta receives the anonymous install ID with a flag saying you opted out, and only uses it for aggregated ad measurement.
+• To measure ads on other platforms, the App includes the SDK of Tenjin, a mobile measurement provider. Tenjin receives app installs and app opens with basic device information, your IP address, an anonymous install ID, and your advertising identifier where available (on iOS only if you chose "Allow" on the tracking prompt). RevenueCat also sends Tenjin your trial and subscription events (product, price and transaction ID), and Tenjin reads trial, renewal, cancellation and refund status for our subscriptions from the Apple App Store using credentials we give it. Tenjin uses this to tell the advertising platform (such as TikTok) which of its ads led to an install, trial or subscription, and passes those install and purchase events, including the price, to that platform for ad measurement. On iOS, Apple also sends ad platforms an anonymous, aggregated install report (SKAdNetwork) that does not identify you.
 
-We never send your training data, notes, photos, videos, AI Coach conversations, or social content to Meta. Meta processes the data it receives under its own privacy policy and may use it to measure and improve ad delivery.
+We never send your training data, notes, photos, videos, AI Coach conversations, or social content to Meta, Tenjin, or any advertising platform. Meta and the other advertising platforms process the data they receive under their own privacy policies and may use it to measure and improve ad delivery.
 
-Your choices: on iOS, choose "Ask App Not to Track" when prompted, or change it later in Settings > Privacy & Security > Tracking. On Android, you can reset or delete your advertising ID in Settings > Privacy > Ads. You can also use FlowRoll with an anonymous account, which has no email address.
+Your choices: on iOS, choose "Ask App Not to Track" when prompted, or change it later in Settings > Privacy & Security > Tracking - the App then stops sharing your advertising identifier and hashed email, and removes a hashed email it had already stored for ad matching. On Android, you can reset or delete your advertising ID in Settings > Privacy > Ads. You can also use FlowRoll with an anonymous account, which has no email address.
 
-6. THIRD-PARTY SERVICE PROVIDERS
+6. WHO WE SHARE DATA WITH
 
-We share data with the following providers only to the extent needed to run and market the App:
+Other users: as described in Section 4.
+
+Service providers. We share data with the following providers only to the extent needed to run and market the App:
 
 • Supabase - cloud database, authentication, file storage, and serverless functions (your account and synced data)
 • Apple and Google - Sign in with Apple / Sign in with Google (if you choose them), and payment processing through the App Store / Google Play
-• OpenAI - AI Coach responses, training analyses, and voice transcription (your messages, a digest of your training data, and voice recordings; OpenAI's API terms state that API data is not used to train its models)
-• Google / YouTube Data API - video recommendations in the AI Coach (search topics only)
-• PostHog (EU-hosted) - usage analytics
+• OpenAI - AI Coach responses, training analyses, web search within the AI Coach, and voice transcription (your messages, a digest of your training data, and voice recordings; OpenAI's API terms state that API data is not used to train its models)
+• Google / YouTube Data API - video recommendations (search topics), and YouTube and TikTok for previews of video links you add (the link you pasted)
+• Google / Gemini API - Roll Analysis (the video clip you upload and what you told us about it; Google's paid API terms state that this content is not used to improve its products)
+• PostHog (EU-hosted) - usage analytics and masked screen recordings of early app use
 • Sentry - crash reporting and performance monitoring
-• RevenueCat - subscription management, and forwarding purchase events to Meta as described in Section 5
+• RevenueCat - subscription management (it also receives your analytics identifier so purchases can be linked to usage), and forwarding purchase events to Meta and Tenjin as described in Section 5
 • Meta Platforms - advertising measurement (Section 5)
+• Tenjin - advertising measurement for other ad platforms such as TikTok (Section 5)
 • Expo - push notification delivery
-• Resend - delivery of feedback and content-report emails to us
+• Resend - email delivery: subscription emails to you, and feedback, support, and content-report notifications to us
+• jsDelivr - a content delivery network that serves the charting library used by some analytics screens (it receives your IP address and device type, not your data)
 
-Each provider processes data under its own privacy policy and our agreements with it. Some of these providers are located outside your country, including in the United States. We do not share your data with any other third parties except as required by law.
+Legal and safety. We may disclose information where the law requires it, in response to a valid request from a court or authority, or where we believe in good faith it is necessary to prevent serious harm, investigate abuse of the App, or protect our legal rights. If we receive a complaint that your content infringes someone's rights, we may share the complaint with you, and your reply with the person who complained.
+
+Business transfer. If FlowRoll is transferred to another operator, your data may be transferred with it, subject to this policy.
+
+International transfers. Some of these providers are located outside your country, including in the United States. Where data leaves the EU, EEA, or UK, we rely on safeguards such as the European Commission's standard contractual clauses or an adequacy decision, as offered by those providers.
+
+Each provider processes data under its own privacy policy and our agreements with it.
 
 7. DATA RETENTION AND DELETION
 
 Your cloud data is retained while your account exists. You can:
 
-• Delete individual techniques, sessions, or posts at any time in the App.
-• Delete your entire account from Settings. This permanently deletes your cloud data - profile, techniques, sessions, social content, AI Coach conversations, support messages, uploaded photos and videos, and your authentication record. Instructions are also available at https://github.com/dave11k/privacy-policies/blob/main/flow-roll-app-account-deletion.txt
+• Delete individual techniques and sessions, remove your posts from the feed, and delete your comments, gym posts, and gym comments at any time in the App. To have something removed that you cannot delete in the App, email us.
+• Delete your entire account from Settings. This permanently deletes your cloud data - profile, techniques, sessions, posts, comments, reactions, follows, blocks, gym memberships and gym posts, AI Coach conversations, support messages, reports you submitted, uploaded photos and videos, and your authentication record. Instructions are also available at https://github.com/dave11k/privacy-policies/blob/main/flow-roll-app-account-deletion.txt
 • Clear local data using the "Clear All Data" option, or by uninstalling the App (this removes local data only; use account deletion to remove server data).
 • Export your data to a JSON file at any time.
 
-Analytics, crash, and advertising-measurement data may be retained by the relevant providers according to their own retention policies.
+What remains after you delete your account:
+
+• Copies held by other users: techniques you sent to them or posted in a gym that they saved, notifications they already received about your activity (which include your name), and your name where another user tagged or typed it in their own session.
+• Gym pages you created: the page (name, logo, schedule) stays for its members and becomes available for another member to claim, no longer linked to you. Email us if you want the page removed.
+• Moderation records: reports made about your content, including a short excerpt of the reported text, are kept without your account identifier for as long as we need them for safety, complaints, and legal claims.
+• Feedback you sent through the feedback form, no longer linked to your account.
+• Purchase records held by Apple, Google, and RevenueCat, and analytics, crash, and advertising-measurement data already held by the relevant providers, under their own retention policies. Contact us if you want us to ask for its removal.
+• Backups, for a limited period until they are overwritten.
+
+If we close an account for breaking our Terms, we may keep the minimum information needed to stop the person re-registering and to deal with complaints or legal claims.
 
 8. DATA SECURITY
 
-All data is encrypted in transit (HTTPS/TLS). Cloud data is protected by authentication and row-level security policies. Authentication tokens are stored in your device's secure storage. Local data security also depends on your device: we recommend using a passcode or biometric lock and keeping your operating system updated.
+All data is encrypted in transit (HTTPS/TLS). Cloud data is protected by authentication and row-level security policies. Authentication tokens are stored in your device's secure storage. Local data security also depends on your device: we recommend using a passcode or biometric lock and keeping your operating system updated. No online service can guarantee absolute security.
 
-9. CHILDREN'S PRIVACY
+9. CHILDREN
 
-FlowRoll is not directed at children under 13, and we do not knowingly collect personal information from children under 13. If you are a parent or guardian and believe your child has provided personal information through the App, please contact us at the address below and we will delete it.
+FlowRoll is not for anyone under 16, and we do not knowingly collect personal information from anyone under 16. If you are a parent or guardian and believe your child has used the App or appears in content on it, contact us at the address below and we will delete the account or remove the content.
 
 10. YOUR RIGHTS
 
-Depending on where you live (including under the GDPR and CCPA), you may have rights to access, correct, delete, export, or restrict or object to the processing of your personal data, and to withdraw consent where processing is based on consent. Most of these can be exercised directly in the App (edit profile, export data, delete account) or in your device settings (tracking and advertising ID). For anything else, contact us at the email below and we will respond to your request.
+Depending on where you live (including under the GDPR, UK GDPR, and CCPA), you may have rights to access, correct, delete, export, or restrict or object to the processing of your personal data, and to withdraw consent where processing is based on consent. Most of these can be exercised directly in the App (edit profile, privacy settings, export data, delete account) or in your device settings (tracking and advertising ID). For anything else, email us and we will respond within one month. These rights also apply if you are not a user but appear in someone else's content.
+
+If you are unhappy with how we handle your data, you can complain to your local data protection authority. Ours is the Data Protection Commission in Ireland (dataprotection.ie).
 
 11. CHANGES TO THIS POLICY
 
@@ -104,9 +157,8 @@ We may update this Privacy Policy from time to time. Changes will be reflected i
 
 12. CONTACT US
 
-If you have questions or concerns about this Privacy Policy or FlowRoll's data practices, please contact us at:
+If you have questions or concerns about this Privacy Policy or FlowRoll's data practices, or want content about you removed, contact:
 
+David Kiely, trading as FlowRoll (Ireland)
 Email: david@flowrollapp.com
 Website: flowrollapp.com
-
-By using FlowRoll, you agree to this Privacy Policy.
